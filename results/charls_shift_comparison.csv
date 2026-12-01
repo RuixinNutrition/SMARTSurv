@@ -1,0 +1,7 @@
+cohort,n,events,event_pct,median_followup_years,age_median,female_pct,n_features,mean_feature_missing_pct
+PBC2,312,140,44.9,6.3,49.8,88.5,10,1.0
+AIDS,467,188,40.3,13.2,–,9.6,5,0.0
+HEART,256,54,21.1,5.03,67.8,28.5,8,1.7
+CSL,446,270,60.5,3.09,–,42.4,5,0.0
+EPI,605,221,36.5,1.82,35.8,43.3,5,0.0
+CHARLS,14947,2381,15.9,9.0,59.0,51.1,59,19.1

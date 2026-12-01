@@ -1,0 +1,16 @@
+model,repeat,auc
+deepsurv,0,0.7857
+deepsurv,1,0.798
+deepsurv,2,0.9385
+deepsurv,3,0.8724
+deepsurv,4,0.9024
+trans,0,0.6839
+trans,1,0.7504
+trans,2,0.7757
+trans,3,0.75
+trans,4,0.7293
+gru,0,0.4352
+gru,1,0.5862
+gru,2,0.6047
+gru,3,0.6911
+gru,4,0.5977

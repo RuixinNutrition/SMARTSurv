@@ -1,0 +1,3 @@
+setting,tasks,models,friedman_chi2,friedman_p,n_sig_pairs,n_pairs
+complete,13,9,35.46666666666664,2.198026370076833e-05,5,36
+mnar60,13,9,41.10769230769233,1.990136134974799e-06,8,36

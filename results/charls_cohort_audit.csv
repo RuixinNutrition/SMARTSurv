@@ -1,0 +1,14 @@
+metric,value
+baseline_respondents,17708
+age_ge45,16963
+code9_overridden_by_death,344
+after_code9_exclusion,14947
+clamped_to_1mo,22
+final_n,14947
+events,2381
+censored,12566
+dated_events,457
+events_w2,413
+events_w3,537
+events_w4,809
+events_w5,622

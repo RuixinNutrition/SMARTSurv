@@ -1,0 +1,12 @@
+﻿scope,wave,our_events,our_cum,our_pct,anchor,anchor_n,anchor_deaths,note
+"Full baseline (17,708)",w2 2013,441,441,2.49%,"Gong et al., Lancet Public Health 2022, supplementary attrition",-,441,Exact match: official roster reports 441 deaths before 2013 wave; our union w2=441.
+"Full baseline (17,708)",w3 2015,563,1004,5.67%,No public full-cohort death roster count located,-,-,"Published mortality papers report restricted-subset events, not full-cohort counts."
+"Full baseline (17,708)",w4 2018,829,1833,10.35%,"Frontiers Public Health 2022;10:751985 (restricted subset, follow to 2018-08-31)",11013,1182,"Not raw-comparable: age>=50, baseline CVD/stroke, missing functional status and non-responders excluded."
+"Full baseline (17,708)",w5 2020,640,2473,13.97%,No public full-cohort death roster count located,-,-,Full-cohort union death total across four sources.
+"Analytic cohort (N=14,947, age>=45, pure code9 excluded)",w2 2013,413,413,2.76%,-,-,-,Analytic events; 28 full-sample deaths removed by analytic filters.
+"Analytic cohort (N=14,947, age>=45, pure code9 excluded)",w3 2015,537,950,6.36%,-,-,-,Analytic events.
+"Analytic cohort (N=14,947, age>=45, pure code9 excluded)",w4 2018,809,1759,11.77%,-,-,-,Analytic events; cumulative mortality 11.8% by 2018.
+"Analytic cohort (N=14,947, age>=45, pure code9 excluded)",w5 2020,622,2381,15.94%,-,-,-,"Final events; crude mortality 19.48 per 1,000 person-years over 122,238 person-years."
+Reconciliation of excluded deaths,full->analytic,-,-,-,-,-,-,"Full 2,473 deaths: 19 age<45 excluded, 73 baseline age missing excluded; 0 deaths among pure code9 excluded set; 344 code9 records overridden by a death record retained."
+Published restricted subset: TCBI mortality (PMID 43035658),to 2020,-,-,-,"TCBI index study, CHARLS",4343,150,Complete biomarker covariate subset; age 67.8 mean; 3.5% deaths; not comparable to full-cohort counts.
+Published restricted subset: frailty trajectory (PMID 43060786),landmark,-,-,-,"FI trajectory study, CHARLS + HRS",1902,-,Age>=65 with three paired frailty index measurements; small trajectory subset.

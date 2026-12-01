@@ -1,0 +1,16 @@
+dataset,setting,mechanism,rate,best_model,best_auc,cox_auc,stattree_best,gru_auc,deepsurv_auc,cox_gap,stattree_gap,gru_rank,best_in_family,cox_robust,conservative_safe,gru_collapsed
+AIDS,full,-,0.0,cox,0.7297,0.7297,0.7297,0.7223,0.7221,0.0,0.0,2,StatTree,True,True,False
+AIDS,missing,MNAR,0.4,cox,0.708,0.708,0.708,0.6904,0.7072,0.0,0.0,5,StatTree,True,True,True
+AIDS,missing,MNAR,0.6,rsf,0.7132,0.7055,0.7132,0.666,0.6984,-0.0076,0.0,5,StatTree,True,True,True
+CSL,full,-,0.0,cox,0.7076,0.7076,0.7076,0.6676,0.6921,0.0,0.0,4,StatTree,True,True,False
+CSL,missing,MNAR,0.4,cox,0.7061,0.7061,0.7061,0.6445,0.6915,0.0,0.0,5,StatTree,True,True,True
+CSL,missing,MNAR,0.6,cox,0.7108,0.7108,0.7108,0.6455,0.6893,0.0,0.0,5,StatTree,True,True,True
+EPI,full,-,0.0,trans,0.7016,0.6477,0.6672,0.6169,0.6569,-0.054,-0.0344,6,DL,False,True,False
+EPI,missing,MNAR,0.4,trans,0.699,0.6572,0.6697,0.6065,0.659,-0.0418,-0.0292,6,DL,False,True,True
+EPI,missing,MNAR,0.6,trans,0.7009,0.6672,0.6672,0.5651,0.6617,-0.0337,-0.0337,6,DL,False,True,True
+HEART,full,-,0.0,deepsurv,0.5885,0.5336,0.5336,0.4949,0.5885,-0.0549,-0.0549,4,DL,False,False,False
+HEART,missing,MNAR,0.4,deepsurv,0.6271,0.545,0.545,0.455,0.6271,-0.0821,-0.0821,5,DL,False,False,True
+HEART,missing,MNAR,0.6,deepsurv,0.5767,0.5386,0.5386,0.4015,0.5767,-0.0381,-0.0381,6,DL,False,True,True
+PBC2,full,-,0.0,deepsurv,0.8951,0.8905,0.8905,0.7711,0.8951,-0.0047,-0.0047,5,DL,True,True,False
+PBC2,missing,MNAR,0.4,cox,0.8865,0.8865,0.8865,0.7113,0.8759,0.0,0.0,6,StatTree,True,True,True
+PBC2,missing,MNAR,0.6,deepsurv,0.864,0.8622,0.8622,0.7002,0.864,-0.0018,-0.0018,6,DL,True,True,True

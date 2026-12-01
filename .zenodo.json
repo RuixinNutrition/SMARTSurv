@@ -1,0 +1,15 @@
+{
+  "title": "SMARTSurv: benchmark harness for landmark dynamic survival prediction under missingness",
+  "description": "Installable benchmark harness with fixed splits, cohort adapters, model registry, IPCW dynamic AUC metrics and a CLI for landmark-based dynamic survival prediction under simulated MCAR/MAR-family/MNAR missingness.",
+  "creators": [
+    {"name": "Zhu, Ruixin"},
+    {"name": "Xie, Miao"},
+    {"name": "Dong, Yu"},
+    {"name": "Guo, Jie"},
+    {"name": "He, Jingjing"}
+  ],
+  "license": "MIT",
+  "version": "0.1.0",
+  "upload_type": "software",
+  "access_right": "open"
+}

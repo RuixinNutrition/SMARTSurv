@@ -1,0 +1,60 @@
+section,variable,label,kind,overall,event,censored,missing_pct,p_value
+Demographics,age,Age (years),cont,59.0 (52.0–66.0),70.0 (61.0–77.0),57.0 (51.0–63.0),0.0,0
+Demographics,gender,Sex: male,binary,7307/14947 (48.9%),1396/2381 (58.6%),5911/12566 (47.0%),0.0,4.09e-25
+Demographics,edu,Education level (1–4),cont,2.0 (1.0–3.0),1.0 (1.0–2.0),2.0 (1.0–3.0),0.2,7.35e-60
+Demographics,marry,Married / partnered,binary,12981/14934 (86.9%),1692/2379 (71.1%),11289/12555 (89.9%),0.1,8.21e-137
+Demographics,rural,Rural residence,binary,9475/14947 (63.4%),1516/2381 (63.7%),7959/12566 (63.3%),0.0,0.775
+Self-reported conditions,hibpe,Hypertension,binary,3915/14783 (26.5%),873/2350 (37.1%),3042/12433 (24.5%),1.1,3.04e-37
+Self-reported conditions,diabe,Diabetes,binary,901/14726 (6.1%),218/2344 (9.3%),683/12382 (5.5%),1.5,3.34e-12
+Self-reported conditions,hearte,Heart disease,binary,1797/14776 (12.2%),405/2349 (17.2%),1392/12427 (11.2%),1.1,2.85e-16
+Self-reported conditions,stroke,Stroke,binary,422/14825 (2.8%),165/2356 (7.0%),257/12469 (2.1%),0.8,1.45e-39
+Self-reported conditions,cancre,Cancer,binary,141/14792 (1.0%),45/2350 (1.9%),96/12442 (0.8%),1.0,3.13e-07
+Self-reported conditions,lunge,Chronic lung disease,binary,1463/14802 (9.9%),434/2353 (18.4%),1029/12449 (8.3%),1.0,9.57e-52
+Self-reported conditions,livere,Liver disease,binary,508/14750 (3.4%),99/2345 (4.2%),409/12405 (3.3%),1.3,0.0285
+Self-reported conditions,kidneye,Kidney disease,binary,829/14761 (5.6%),156/2343 (6.7%),673/12418 (5.4%),1.2,0.0193
+Self-reported conditions,psyche,Psychiatric disease,binary,220/14794 (1.5%),55/2352 (2.3%),165/12442 (1.3%),1.0,0.000287
+Self-reported conditions,arthre,Arthritis,binary,4963/14827 (33.5%),822/2358 (34.9%),4141/12469 (33.2%),0.8,0.125
+Self-reported conditions,dyslipe,Dyslipidemia,binary,1401/14563 (9.6%),202/2313 (8.7%),1199/12250 (9.8%),2.6,0.124
+Self-reported conditions,memrye,Memory-related disease,binary,288/14808 (1.9%),145/2351 (6.2%),143/12457 (1.1%),0.9,3.33e-58
+Self-reported conditions,asthmae,Asthma,binary,684/14800 (4.6%),223/2353 (9.5%),461/12447 (3.7%),1.0,4e-34
+Self-reported conditions,digeste,Digestive disease,binary,3207/14819 (21.6%),467/2357 (19.8%),2740/12462 (22.0%),0.9,0.0202
+Function & psychology,adlab_c,ADL difficulty score (0–6),cont,0.0 (0.0–0.0),0.0 (0.0–1.0),0.0 (0.0–0.0),1.7,3.87e-136
+Function & psychology,iadl,IADL difficulty score (0–5),cont,0.0 (0.0–0.0),0.0 (0.0–2.0),0.0 (0.0–0.0),0.6,2.77e-164
+Function & psychology,cesd10,"CESD-10 depressive score (0–30, higher = worse)",cont,7.0 (3.0–12.0),9.0 (4.0–14.0),7.0 (3.0–12.0),8.3,7.81e-18
+Function & psychology,total_cognition,"Cognition score (0–21, higher = better)",cont,12.5 (9.5–14.5),11.0 (8.0–13.5),12.5 (10.0–14.5),27.7,1.64e-37
+Function & psychology,satlife,Life satisfaction (1–5),cont,3.0 (3.0–3.0),3.0 (3.0–4.0),3.0 (3.0–3.0),17.8,0.0091
+Function & psychology,disability,Disability,binary,2795/14859 (18.8%),753/2359 (31.9%),2042/12500 (16.3%),0.6,2.2e-70
+Lifestyle,smokev,Ever smoked,binary,6049/14856 (40.7%),1202/2356 (51.0%),4847/12500 (38.8%),0.6,1.72e-28
+Lifestyle,drinkev,Ever drank alcohol,binary,5906/14842 (39.8%),1042/2354 (44.3%),4864/12488 (38.9%),0.7,1.51e-06
+Lifestyle,vgact_c,Vigorous physical activity,binary,2054/5886 (34.9%),195/873 (22.3%),1859/5013 (37.1%),60.6,4.55e-17
+Lifestyle,mdact_c,Moderate physical activity,binary,3341/5882 (56.8%),350/872 (40.1%),2991/5010 (59.7%),60.6,7.69e-27
+Lifestyle,ltact_c,Light physical activity,binary,4671/5869 (79.6%),610/869 (70.2%),4061/5000 (81.2%),60.7,1.4e-13
+Lifestyle,exercise,Any exercise,binary,5218/5881 (88.7%),675/871 (77.5%),4543/5010 (90.7%),60.7,1.39e-29
+Physical examination,systo,Systolic blood pressure,cont,126.5 (114.0–142.0),136.0 (119.5–152.5),125.5 (113.5–140.0),19.6,2.15e-60
+Physical examination,diasto,Diastolic blood pressure,cont,74.5 (67.0–83.0),76.0 (67.0–85.0),74.5 (67.0–83.0),19.6,0.000749
+Physical examination,pulse,Pulse,cont,71.5 (65.0–78.5),73.5 (66.5–81.0),71.5 (65.0–78.0),19.6,2.53e-15
+Physical examination,bmi,BMI,cont,23.0 (20.7–25.7),21.8 (19.6–24.5),23.2 (21.0–25.9),20.2,4.84e-49
+Physical examination,mheight,Height,cont,1.6 (1.5–1.6),1.6 (1.5–1.6),1.6 (1.5–1.6),19.8,0.00635
+Physical examination,mweight,Weight,cont,57.6 (50.7–65.6),54.0 (46.8–62.2),58.2 (51.4–66.0),19.6,3.03e-46
+Physical examination,mwaist,Waist circumference,cont,84.6 (78.0–92.0),83.1 (76.1–91.1),85.0 (78.0–92.0),19.4,3.13e-08
+Physical examination,rgrip,Right grip strength,cont,30.5 (24.5–39.0),27.2 (20.0–35.0),31.0 (25.0–39.6),20.7,1.1e-56
+Physical examination,lgrip,Left grip strength,cont,29.8 (23.0–37.0),26.0 (19.5–33.4),30.0 (24.0–37.9),20.6,1.92e-50
+Physical examination,wspeed,"Walking test, mean of two trials (source units retained)",cont,4.1 (3.3–5.3),4.5 (3.6–6.2),4.0 (3.3–5.0),64.8,1.02e-30
+Physical examination,puff,Peak flow,cont,280.0 (200.0–370.0),220.0 (145.0–320.0),300.0 (203.0–380.0),22.3,1.96e-91
+Blood biomarkers,bl_glu,Fasting glucose,cont,102.6 (94.5–113.9),104.4 (94.9–119.0),102.2 (94.5–113.0),31.1,2.12e-06
+Blood biomarkers,bl_hbalc,HbA1c,cont,5.1 (4.9–5.4),5.1 (4.9–5.5),5.1 (4.9–5.4),30.6,0.261
+Blood biomarkers,bl_crea,Creatinine,cont,0.8 (0.7–0.9),0.8 (0.7–0.9),0.8 (0.6–0.9),31.1,4.25e-25
+Blood biomarkers,bl_bun,BUN,cont,15.2 (12.6–18.3),15.7 (13.0–19.1),15.1 (12.6–18.2),31.0,1.39e-07
+Blood biomarkers,bl_cho,Total cholesterol,cont,190.2 (166.6–215.3),187.1 (160.8–214.9),190.6 (167.4–215.3),31.0,0.000307
+Blood biomarkers,bl_tg,Triglycerides,cont,106.2 (75.2–155.8),102.7 (72.6–148.7),107.1 (76.1–156.6),31.0,0.000467
+Blood biomarkers,bl_hdl,HDL cholesterol,cont,49.1 (40.2–59.9),50.3 (40.1–61.5),49.1 (40.2–59.5),31.0,0.0446
+Blood biomarkers,bl_ldl,LDL cholesterol,cont,114.0 (92.8–136.9),110.2 (87.5–134.5),114.4 (93.6–137.2),31.1,8.42e-06
+Blood biomarkers,bl_crp,CRP,cont,1.1 (0.6–2.2),1.5 (0.7–4.0),1.0 (0.5–2.0),31.0,1.16e-40
+Blood biomarkers,bl_ua,Uric acid,cont,4.3 (3.6–5.2),4.6 (3.7–5.6),4.3 (3.6–5.1),31.0,3.15e-16
+Blood biomarkers,bl_hgb,Hemoglobin,cont,14.2 (13.0–15.5),14.1 (12.8–15.5),14.3 (13.1–15.6),31.7,0.00801
+Blood biomarkers,bl_hct,Hematocrit,cont,41.5 (37.8–45.2),41.3 (37.0–45.3),41.6 (37.9–45.2),30.0,0.0175
+Blood biomarkers,bl_mcv,MCV,cont,91.4 (86.9–95.7),92.7 (87.7–97.1),91.2 (86.7–95.4),31.6,5.39e-12
+Blood biomarkers,bl_plt,Platelets,cont,207.0 (162.0–255.0),201.0 (156.0–255.0),207.0 (163.0–254.0),31.6,0.0305
+Blood biomarkers,bl_wbc,WBC count,cont,6.0 (5.0–7.2),6.1 (5.0–7.6),5.9 (5.0–7.2),31.7,0.00013
+Blood biomarkers,bl_cysc,Cystatin C,cont,1.0 (0.9–1.1),1.1 (1.0–1.4),1.0 (0.8–1.1),47.3,3.99e-125
+Blood biomarkers,bl_fasting,Fasted blood draw,binary,9437/10268 (91.9%),1328/1461 (90.9%),8109/8807 (92.1%),31.3,1

@@ -1,0 +1,38 @@
+==========================================================================
+LOCO robustness check (leave-one-cohort-out) -- SMARTSurv
+thresholds: Cox robust gap <= 0.02; conservative safe gap <= 0.05; GRU collapse = rank >= 4 under missingness
+==========================================================================
+
+Held-out: AIDS   (train on CSL, EPI, HEART, PBC2)
+  full/-/0.0       best=cox      Cox gap=+0.000 (robust) | StatTree gap=+0.000 (safe) | GRU rank=2 (n/a (complete data))
+  missing/MNAR/0.4 best=cox      Cox gap=+0.000 (robust) | StatTree gap=+0.000 (safe) | GRU rank=5 (collapsed)
+  missing/MNAR/0.6 best=rsf      Cox gap=-0.008 (robust) | StatTree gap=+0.000 (safe) | GRU rank=5 (collapsed)
+
+Held-out: CSL   (train on AIDS, EPI, HEART, PBC2)
+  full/-/0.0       best=cox      Cox gap=+0.000 (robust) | StatTree gap=+0.000 (safe) | GRU rank=4 (n/a (complete data))
+  missing/MNAR/0.4 best=cox      Cox gap=+0.000 (robust) | StatTree gap=+0.000 (safe) | GRU rank=5 (collapsed)
+  missing/MNAR/0.6 best=cox      Cox gap=+0.000 (robust) | StatTree gap=+0.000 (safe) | GRU rank=5 (collapsed)
+
+Held-out: EPI   (train on AIDS, CSL, HEART, PBC2)
+  full/-/0.0       best=trans    Cox gap=-0.054 (FAIL) | StatTree gap=-0.034 (safe) | GRU rank=6 (n/a (complete data))
+  missing/MNAR/0.4 best=trans    Cox gap=-0.042 (FAIL) | StatTree gap=-0.029 (safe) | GRU rank=6 (collapsed)
+  missing/MNAR/0.6 best=trans    Cox gap=-0.034 (FAIL) | StatTree gap=-0.034 (safe) | GRU rank=6 (collapsed)
+
+Held-out: HEART   (train on AIDS, CSL, EPI, PBC2)
+  full/-/0.0       best=deepsurv Cox gap=-0.055 (FAIL) | StatTree gap=-0.055 (FAIL) | GRU rank=4 (n/a (complete data))
+  missing/MNAR/0.4 best=deepsurv Cox gap=-0.082 (FAIL) | StatTree gap=-0.082 (FAIL) | GRU rank=5 (collapsed)
+  missing/MNAR/0.6 best=deepsurv Cox gap=-0.038 (FAIL) | StatTree gap=-0.038 (safe) | GRU rank=6 (collapsed)
+
+Held-out: PBC2   (train on AIDS, CSL, EPI, HEART)
+  full/-/0.0       best=deepsurv Cox gap=-0.005 (robust) | StatTree gap=-0.005 (safe) | GRU rank=5 (n/a (complete data))
+  missing/MNAR/0.4 best=cox      Cox gap=+0.000 (robust) | StatTree gap=+0.000 (safe) | GRU rank=6 (collapsed)
+  missing/MNAR/0.6 best=deepsurv Cox gap=-0.002 (robust) | StatTree gap=-0.002 (safe) | GRU rank=6 (collapsed)
+
+==========================================================================
+LOCO pass-rates (every held-out cohort must satisfy each claim)
+==========================================================================
+  cox_robust          : 9/15  (60%)
+  conservative_safe   : 13/15  (87%)
+  gru_collapsed       : 10/10  (100%)
+
+Note: validation target matches the paper's claims (Cox robust lower bound, conservative recommendation safety, GRU collapse consistency), not 'same family optimal in every cohort' (which legitimately varies).

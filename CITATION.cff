@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and the archived release."
+type: software
+title: "SMARTSurv: benchmark harness for landmark dynamic survival prediction under missingness"
+version: 0.1.0
+date-released: "2026-11-22"
+license: MIT
+authors:
+  - family-names: Zhu
+    given-names: Ruixin
+  - family-names: Xie
+    given-names: Miao
+  - family-names: Dong
+    given-names: Yu
+  - family-names: Guo
+    given-names: Jie
+  - family-names: He
+    given-names: Jingjing
+preferred-citation:
+  type: article
+  title: "SMARTSurv: a reproducible framework for benchmarking landmark-based dynamic survival prediction under missingness in small cohorts"
+  journal: Bioinformatics
+  year: 2026
+  status: submitted
